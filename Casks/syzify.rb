@@ -1,9 +1,9 @@
 cask "syzify" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.16.0"
-  sha256 arm:   "8951980d2ced023e7bd9f8c9b17eaf91ce1b40f3aef44447885ada6fb6356cf9",
-         intel: "bbae73a0a28fe190b4c7ba9d0f9422069b3525606b8ee5354f828de6c8cfa9d8"
+  version "0.17.0"
+  sha256 arm:   "30e9efbd09e9ce5ee2bc3b04a9dfbd3e3140a7bc7848c28b7b430a68e331382c",
+         intel: "a8f202a55e30c0649e5e54cf59c65ce8e1177e665ce7b228df73478eef765e7e"
 
   url "https://github.com/Stasyanz/syzify/releases/download/v#{version}/Syzify_#{version}_#{arch}.dmg"
   name "Syzify"
